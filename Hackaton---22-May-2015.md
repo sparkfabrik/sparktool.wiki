@@ -5,6 +5,7 @@
 Dependencies:
 * >= PHP 5.4 with xdebug
 * composer: https://getcomposer.org
+* git flow: https://github.com/nvie/gitflow
 
 INIT:
 ```
@@ -65,3 +66,21 @@ Congratulations, we are now ready to go, running `./spark.php redmine:search` yo
 | 8915 | 22-05-2015 | 22-05-2015 00:05:21 | Feature |         | Paolo Pustorino |          | New    |           | XMP-000 - Check if the moon is made of cheese      |
 +------+------------+---------------------+---------+---------+-----------------+----------+--------+-----------+----------------------------------------------------+
 ```
+
+## How to make contributions
+
+### GIT branch naming convention
+
+The branch name must follow the following scheme: `ST-[ISSUE_NUMBER]_[issue_title]`
+For example: `ST-22_crete_phar_package_semantic_version“
+
+Use git flow to create the branch:
+`git flow feature start ST-22_crete_phar_package_semantic_version`
+
+### GIT commit message
+
+Convention: `refs #ISSUE_NUMBER: Issue title - Commit message`
+Example: `refs #8: Redmine search - Change getRedmineClient with new API, refactor composer.json`
+
+
+
