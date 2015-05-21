@@ -48,6 +48,7 @@ Where [YOUR-API-KEY-WITHOUT-THE-BRACKETS] can be obtained from your redmine acco
 Congratulations, we are now ready to go, running `./spark.php redmine:search` you should see something like this:
 
 ```
+% ./spark.php redmine:search
 +------+------------+---------------------+---------+---------+-----------------+----------+--------+-----------+----------------------------------------------------+
 | ID   | Created    | Updated             | Tracker | Version | Author          | Assigned | Status | Estimated | Subject                                            |
 +------+------------+---------------------+---------+---------+-----------------+----------+--------+-----------+----------------------------------------------------+
