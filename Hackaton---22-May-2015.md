@@ -1,5 +1,15 @@
 # How to setup the environment
 
-## Clone the project
+## Setup the project
 
-`git@github.com:sparkfabrik/sparktool.git`
+Dependencies:
+* >= PHP 5.4 with xdebug
+* composer: https://getcomposer.org
+
+Setup the project:
+```
+mkdir -p ~/spark/cli/hackaton
+cd ~/spark/cli/hackaton
+git clone git@github.com:sparkfabrik/sparktool.git
+composer install
+```
