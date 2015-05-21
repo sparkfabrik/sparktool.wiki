@@ -71,16 +71,16 @@ Congratulations, we are now ready to go, running `./spark.php redmine:search` yo
 
 ### GIT branch naming convention
 
-The branch name must follow the following scheme: `ST-[ISSUE_NUMBER]_[issue_title]`
-For example: `ST-22_crete_phar_package_semantic_version“
+* Convention: `ST-[ISSUE_NUMBER]_[issue_title]`
+* Example: `ST-22_crete_phar_package_semantic_version“
 
 Use git flow to create the branch:
 `git flow feature start ST-22_crete_phar_package_semantic_version`
 
 ### GIT commit message
 
-Convention: `refs #ISSUE_NUMBER: Issue title - Commit message`
-Example: `refs #8: Redmine search - Change getRedmineClient with new API, refactor composer.json`
+* Convention: `refs #ISSUE_NUMBER: Issue title - Commit message`
+* Example: `refs #8: Redmine search - Change getRedmineClient with new API, refactor composer.json`
 
 
 
