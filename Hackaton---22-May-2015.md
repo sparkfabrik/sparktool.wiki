@@ -72,7 +72,7 @@ Congratulations, we are now ready to go, running `./spark.php redmine:search` yo
 ### GIT branch naming convention
 
 * Convention: `ST-[ISSUE_NUMBER]_[issue_title]`
-* Example: `ST-22_crete_phar_package_semantic_version“
+* Example: `ST-22_crete_phar_package_semantic_version`
 
 Use git flow to create the branch:
 `git flow feature start ST-22_crete_phar_package_semantic_version`
