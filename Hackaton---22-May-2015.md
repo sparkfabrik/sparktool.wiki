@@ -83,4 +83,15 @@ Use git flow to create the branch:
 * Example: `refs #8: Redmine search - Change getRedmineClient with new API, refactor composer.json`
 
 
+### Coding standard
 
+We are using PSR2, to check your code run the following command:
+`bin/phpcs --standard=PSR2 --error-severity=1 --warning-severity=8 src tests`
+
+Please note that the very same command is executed by travis-ci during the build, you are warned :)
+
+### Execute the tests
+
+As simple as `bin/phpunit`
+
+Check the coverage: `open build/codeCoverage/index.html`
