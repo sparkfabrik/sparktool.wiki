@@ -38,7 +38,7 @@ Just setup the file as follows:
 spark:
     services:
         redmine_credentials:
-            redmine_url:          https://projects.agavee.com
+            redmine_url:          https://your.redmin.address.tld
             redmine_api_key:      [YOUR-API-KEY-WITHOUT-THE-BRACKETS]
     projects:
         redmine_project_id:   ~
@@ -46,7 +46,7 @@ spark:
         branch_pattern:       '%(story_prefix)-%(story_code)_%(issue_id)_%(story_name)'
 ```
 
-Where [YOUR-API-KEY-WITHOUT-THE-BRACKETS] can be obtained from your redmine account: https://projects.agavee.com/my/account
+Where [YOUR-API-KEY-WITHOUT-THE-BRACKETS] can be obtained from your Redmine account: https://your.redmin.address.tld/my/account
 
 Congratulations, we are now ready to go, running `./spark.php redmine:search` you should see something like this:
 
@@ -55,17 +55,17 @@ Congratulations, we are now ready to go, running `./spark.php redmine:search` yo
 +------+------------+---------------------+---------+---------+-----------------+----------+--------+-----------+----------------------------------------------------+
 | ID   | Created    | Updated             | Tracker | Version | Author          | Assigned | Status | Estimated | Subject                                            |
 +------+------------+---------------------+---------+---------+-----------------+----------+--------+-----------+----------------------------------------------------+
-| 8925 | 22-05-2015 | 22-05-2015 00:05:49 | Feature |         | Paolo Pustorino |          | New    |           | XMP-010 - Congratulate with the ne who wrote this  |
-| 8924 | 22-05-2015 | 22-05-2015 00:05:36 | Feature |         | Paolo Pustorino |          | New    |           | XMP-009 - Feed the troll                           |
-| 8923 | 22-05-2015 | 22-05-2015 00:05:45 | Feature |         | Paolo Pustorino |          | New    |           | XMP-008 - Walk like an egyptian                    |
-| 8922 | 22-05-2015 | 22-05-2015 00:05:22 | Feature |         | Paolo Pustorino |          | New    |           | XMP-007 - Tamarrow never dies!                     |
-| 8921 | 22-05-2015 | 22-05-2015 00:05:44 | Feature |         | Paolo Pustorino |          | New    |           | XMP-006 - Find the droids they were looking for    |
-| 8920 | 22-05-2015 | 22-05-2015 00:05:02 | Feature |         | Paolo Pustorino |          | New    |           | XMP-005 - Find something new for this silly list   |
-| 8919 | 22-05-2015 | 22-05-2015 00:05:08 | Feature |         | Paolo Pustorino |          | New    |           | XMP-004 - Deliver a message to Vasco Rossi         |
-| 8918 | 22-05-2015 | 22-05-2015 00:05:48 | Bug     |         | Paolo Pustorino |          | New    |           | XMP-003 - Take a look at "The Purge" without pukin |
-| 8917 | 22-05-2015 | 22-05-2015 00:05:56 | Bug     |         | Paolo Pustorino |          | New    |           | XMP-002 - Paolo Mainardi's dog is thirsty          |
-| 8916 | 22-05-2015 | 22-05-2015 00:05:59 | Feature |         | Paolo Pustorino |          | New    |           | XMP-001 - Find who killed Laura Palmer             |
-| 8915 | 22-05-2015 | 22-05-2015 00:05:21 | Feature |         | Paolo Pustorino |          | New    |           | XMP-000 - Check if the moon is made of cheese      |
+| 8925 | 22-05-2015 | 22-05-2015 00:05:49 | Feature |         | John Doe        |          | New    |           | XMP-010 - Congratulate with the ne who wrote this  |
+| 8924 | 22-05-2015 | 22-05-2015 00:05:36 | Feature |         | John Doe        |          | New    |           | XMP-009 - Feed the troll                           |
+| 8923 | 22-05-2015 | 22-05-2015 00:05:45 | Feature |         | John Doe        |          | New    |           | XMP-008 - Walk like an egyptian                    |
+| 8922 | 22-05-2015 | 22-05-2015 00:05:22 | Feature |         | John Doe        |          | New    |           | XMP-007 - Tamarrow never dies!                     |
+| 8921 | 22-05-2015 | 22-05-2015 00:05:44 | Feature |         | John Doe        |          | New    |           | XMP-006 - Find the droids they were looking for    |
+| 8920 | 22-05-2015 | 22-05-2015 00:05:02 | Feature |         | John Doe        |          | New    |           | XMP-005 - Find something new for this silly list   |
+| 8919 | 22-05-2015 | 22-05-2015 00:05:08 | Feature |         | John Doe        |          | New    |           | XMP-004 - Deliver a message to Vasco Rossi         |
+| 8918 | 22-05-2015 | 22-05-2015 00:05:48 | Bug     |         | John Doe        |          | New    |           | XMP-003 - Take a look at "The Purge" without pukin |
+| 8917 | 22-05-2015 | 22-05-2015 00:05:56 | Bug     |         | John Doe        |          | New    |           | XMP-002 - Paolo Mainardi's dog is thirsty          |
+| 8916 | 22-05-2015 | 22-05-2015 00:05:59 | Feature |         | John Doe        |          | New    |           | XMP-001 - Find who killed Laura Palmer             |
+| 8915 | 22-05-2015 | 22-05-2015 00:05:21 | Feature |         | John Doe        |          | New    |           | XMP-000 - Check if the moon is made of cheese      |
 +------+------------+---------------------+---------+---------+-----------------+----------+--------+-----------+----------------------------------------------------+
 ```
 
