@@ -90,6 +90,8 @@ Use git flow to create the branch:
 We are using PSR2, to check your code run the following command:
 `bin/phpcs --standard=PSR2 --error-severity=1 --warning-severity=8 src tests`
 
+Autofix: `bin/phpcbf --standard=PSR2 [dir]`
+
 Please note that the very same command is executed by travis-ci during the build, you are warned :)
 
 ### Execute the tests
