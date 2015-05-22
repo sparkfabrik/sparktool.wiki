@@ -12,9 +12,7 @@ INIT:
 mkdir -p ~/spark/cli/hackaton
 cd ~/spark/cli/hackaton
 git clone git@github.com:sparkfabrik/sparktool.git . 
-composer self-update (to avoid error with doctrine/instantiator dependency) 
 composer install
-
 wget -O .spark.yml https://gist.githubusercontent.com/paolomainardi/f9f648fe41bb72d33957/raw/19d043ba14af3a777db45edc588a1141df738458/gistfile1.txt
 ./spark.php
 ```
