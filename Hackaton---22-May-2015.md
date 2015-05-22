@@ -89,13 +89,13 @@ Use git flow to create the branch:
 
 We are using PSR2, to check your code run the following command:
 `bin/phpcs --standard=PSR2 --error-severity=1 --warning-severity=8 src tests`
-or more comfortably
-`tools/cscheck'
+or more comfortably  
+`tools/cscheck`
 
-If you don't want to run head down to fix all possibile silly errors like blank spaces, indentations and wild brackets, you can make the machine work for you with
+If you don't want to run head down to fix all possibile silly errors like blank spaces, indentations and wild brackets, you can make the machine work for you with  
 `bin/phpcbf --standard=PSR2 [dir]`
 or more comfortably
-`tools/csfix'
+`tools/csfix`
 
 Please note that the very same command is executed by travis-ci during the build, you are warned :)
 
